@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Nightlap</title>
+<meta name="description" content="Help with Nightlap: getting started, common problems and how to get in touch.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/icon.svg" alt=""><span>Nightlap</span></a>
+    <nav aria-label="Main">
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <h1>Support</h1>
+    <p class="note">Questions, bugs or ideas: write to <a href="mailto:contact@nightlap.de">contact@nightlap.de</a>. It helps to say what you did, what you expected and what happened instead, plus a screenshot if you can.</p>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>In Le Mans Ultimate, open Settings &gt; Gameplay and turn on <strong>Enable Plugins</strong>. Restart the game. Nightlap needs this for both the race data and the camera control.</li>
+      <li>Join the race server as a spectator.</li>
+      <li>Start Nightlap. The status dot turns green and shows the track and session once it sees the game.</li>
+      <li>In Nightlap, click <strong>Overlays</strong>. Add each overlay you want to OBS as a <strong>Browser Source</strong> with the address shown, at your canvas size (usually 1920 × 1080).</li>
+    </ol>
+    <p>Start Nightlap before the green flag: places gained and lost are counted from the start.</p>
+
+    <h2>Common problems</h2>
+    <h3>The status dot stays red</h3>
+    <p>Check that Le Mans Ultimate is running, plugins are enabled (and the game was restarted after turning them on) and that you have joined a session.</p>
+    <h3>The camera doesn't move</h3>
+    <p>Same checks as above. The camera uses the game's built-in web API on port 6397 on the same PC.</p>
+    <h3>An overlay stays empty in OBS</h3>
+    <p>Make sure Nightlap is running, then right-click the source in OBS and choose <strong>Refresh</strong>. The dot next to each overlay in Nightlap's Overlays panel shows whether OBS is connected.</p>
+    <h3>Car logos are missing</h3>
+    <p>Nightlap doesn't ship car maker logos, because they are the makers' trademarks. Click <strong>Overlays</strong> &gt; <strong>Open logos folder</strong> and add one image per make. The help file in that folder lists the file name each make needs. Until then, a short text badge is shown.</p>
+
+    <h2>Questions</h2>
+    <h3>Does Nightlap need an internet connection or an account?</h3>
+    <p>No. It only talks to the game and to OBS on the same PC. See the <a href="/privacy/">privacy policy</a>.</p>
+    <h3>Does it work with other racing games?</h3>
+    <p>No, Nightlap is made for Le Mans Ultimate only.</p>
+    <h3>Where are my files?</h3>
+    <p>Recordings are in <code>Documents\Nightlap\recordings</code>, logos in <code>Documents\Nightlap\logos</code>. The settings file is shown under <strong>Advanced</strong> in the app.</p>
+    <h3>I used LMU Cast before</h3>
+    <p>Nightlap is the same app under a new name. On its first start it copies your LMU Cast settings, cup lists, logos and recordings. After that you can uninstall LMU Cast.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Jonas Knoefel</span>
+    <nav aria-label="Legal">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/impressum/">Impressum</a>
+    </nav>
+    <p>Nightlap is an independent fan project. It is not affiliated with or endorsed by Le Mans Ultimate, Studio 397, Motorsport Games, the ACO or the FIA WEC. Le Mans Ultimate and other names are trademarks of their owners.</p>
+  </div>
+</footer>
+</body>
+</html>

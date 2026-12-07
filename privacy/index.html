@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Nightlap</title>
+<meta name="description" content="What Nightlap and nightlap.de do with your data.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/icon.svg" alt=""><span>Nightlap</span></a>
+    <nav aria-label="Main">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page" data-page="privacy">
+  <div class="wrap">
+<h1>Nightlap privacy policy</h1>
+<p>Last updated: 7 December 2026</p>
+<p>Nightlap is a casting companion for the sim racing game Le Mans Ultimate (LMU). It runs on your PC next to the game and OBS. This policy explains what data the app and its website, <a href="https://nightlap.de">nightlap.de</a>, handle and where that data goes.</p>
+<p><strong>In short:</strong> Nightlap doesn't send any data to the developer or to anyone else. Everything it reads stays on your PC, except what you choose to show on your stream.</p>
+<h2>Who is responsible</h2>
+<p>Nightlap is made by Jonas Knoefel, an independent developer. For questions about this policy, contact: <strong>contact@nightlap.de</strong>. Postal address: see the <a href="https://nightlap.de/impressum/">Impressum</a>.</p>
+<h2>What Nightlap reads</h2>
+<p>While it runs, Nightlap reads the current session from LMU on the same PC, through LMU's shared memory and LMU's local web API. This includes:</p>
+<ul><li>driver names and team names of every car in the session</li><li>car numbers, classes, makes and liveries</li><li>timing, positions, laps, pit stops, penalties, damage and session details (track, weather, flags)</li></ul>
+<p>Driver and team names come from the game. In league racing these are often real names, so they can identify people.</p>
+<p>Nightlap doesn't read anything else from your PC. It doesn't read your Windows account, your Steam account or files outside its own folders.</p>
+<h2>What Nightlap stores</h2>
+<p>All of this is saved on your PC only:</p>
+<div class="table-scroll"><table><thead><tr><th>What</th><th>Where</th><th>Contains</th></tr></thead><tbody><tr><td>Settings</td><td><code>%APPDATA%\JonasKnoefel.Nightlap\config.json</code></td><td>App settings, league name</td></tr><tr><td>Cup lists</td><td><code>%APPDATA%\JonasKnoefel.Nightlap\cups.json</code></td><td>Car numbers or driver names you paste in, with their cup (Pro, Am, ...)</td></tr><tr><td>Recordings</td><td><code>Documents\Nightlap\recordings</code></td><td>A session as it happened, including driver and team names. Only made when you press <strong>Record</strong></td></tr><tr><td>Logos</td><td><code>Documents\Nightlap\logos</code></td><td>Car make logos you add yourself</td></tr><tr><td>View settings</td><td>The app's own browser storage</td><td>Which table columns and feed entries you switched on or off</td></tr></tbody></table></div>
+<p>In the Microsoft Store version, Windows may keep the files under <code>%APPDATA%</code> in the app's package folder instead (<code>%LOCALAPPDATA%\Packages\...</code>).</p>
+<p>If you used Nightlap under its old name, LMU Cast, Nightlap copies your settings, cup lists, logos and recordings from <code>%APPDATA%\com.lefoenk.lmucast</code> the first time it starts. The old folder is left as it was.</p>
+<h2>What Nightlap sends, and where</h2>
+<ul><li><strong>Overlays:</strong> Nightlap runs a small web server that only programs on the same PC can connect to (<code>127.0.0.1</code>). OBS loads the overlays from it. What the overlays show (driver names, positions, timing) is then part of your stream, which you control.</li><li><strong>Camera control:</strong> Nightlap tells LMU which car and camera to show, through LMU's web API on the same PC.</li></ul>
+<p>Nightlap makes no other network connections. It has no accounts, no analytics, no advertising, no crash reporting and no tracking. The developer receives no data from it.</p>
+<h2>Website (nightlap.de)</h2>
+<p>The website is hosted on GitHub Pages (GitHub, Inc., USA). When you open it, GitHub receives your IP address and the usual request details (page, browser, time) to deliver the page and to keep the service secure. GitHub may keep these logs for a short time. The developer doesn't see them. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The legal basis is the developer's legitimate interest in running the website (Art. 6(1)(f) GDPR).</p>
+<p>The website uses no cookies, no analytics, no advertising and no fonts or scripts from other servers.</p>
+<h2>Email</h2>
+<p>If you write to contact@nightlap.de, the message goes through an email forwarding service to the developer's inbox. Your address and message are used only to answer you and are deleted when they are no longer needed for that. The legal basis is your request (Art. 6(1)(b) and (f) GDPR).</p>
+<h2>Streaming other people's names</h2>
+<p>When you stream with Nightlap, the overlays show the names of the drivers in the session. Deciding what to show on your stream, and agreeing it with your league's drivers where needed, is up to you as the caster.</p>
+<h2>Microsoft Store</h2>
+<p>If you install Nightlap from the Microsoft Store, Microsoft handles the download, updates and any data the Store itself collects, under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. The developer may see the anonymous, combined install and crash statistics Microsoft gives to every Store developer. These don't include your name or any race data.</p>
+<h2>Deleting your data</h2>
+<ol><li>Uninstall Nightlap (Windows Settings &gt; Apps &gt; Nightlap &gt; Uninstall). This removes the app and, for the Store version, its settings.</li><li>Delete the <code>Documents\Nightlap</code> folder to remove recordings and logos.</li><li>If you installed Nightlap with the installer instead of the Store, also delete <code>%APPDATA%\JonasKnoefel.Nightlap</code>.</li></ol>
+<p>The app sends the developer nothing, so there is nothing about your use of the app to request, correct or delete on the developer's side.</p>
+<h2>Your rights</h2>
+<p>For anything the developer does hold, such as an email you sent, you can ask for a copy, a correction, deletion, restriction or a portable copy, and you can object to its use. Write to contact@nightlap.de. You can also complain to a data protection authority, for example the one where you live.</p>
+<h2>Children</h2>
+<p>Nightlap isn't aimed at children and doesn't knowingly collect data from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published at the same address with a new date at the top. If Nightlap ever starts sending data off your PC, this policy will say so before that version is released.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Jonas Knoefel</span>
+    <nav aria-label="Legal">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/impressum/">Impressum</a>
+    </nav>
+    <p>Nightlap is an independent fan project. It is not affiliated with or endorsed by Le Mans Ultimate, Studio 397, Motorsport Games, the ACO or the FIA WEC. Le Mans Ultimate and other names are trademarks of their owners.</p>
+  </div>
+</footer>
+</body>
+</html>

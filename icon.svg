@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Nightlap app icon: three slanted timing-tower slabs. Master for `npx tauri icon`. -->
+  <rect width="1024" height="1024" rx="224" fill="#0f1218"/>
+  <path d="M304 240H848L784 384H240Z" fill="#e8ebf0"/>
+  <path d="M272 448H720L656 592H208Z" fill="#e21e19"/>
+  <path d="M240 656H560L496 800H176Z" fill="#3b82f6"/>
+</svg>

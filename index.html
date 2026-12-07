@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightlap: broadcast graphics and live timing for Le Mans Ultimate leagues</title>
+<meta name="description" content="Nightlap is a free casting companion for Le Mans Ultimate league races: live timing, battles, a race feed, camera control and OBS overlays.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/icon.svg" alt=""><span>Nightlap</span></a>
+    <nav aria-label="Main">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="kicker"><i></i><i></i><i></i>For Le Mans Ultimate leagues</div>
+        <h1>Cast the race like it's on TV</h1>
+        <p class="lead">Nightlap runs on your casting PC next to Le Mans Ultimate and OBS. It reads the race while you spectate, shows you where the fights are, moves the camera for you and draws endurance-style overlays for your stream.</p>
+        <div class="cta">
+          <span class="badge">Coming soon to the Microsoft Store</span>
+          <span class="dim">Free · Windows 10 and 11</span>
+        </div>
+      </div>
+
+      <figure class="tower" aria-label="Example of the timing tower overlay">
+        <div class="tower-head"><span class="stripes"><i></i><i></i></span>Your league<span class="lap">Lap 42</span></div>
+        <ol>
+          <li><span class="pos">1</span><span class="cls hy"></span><span class="num">7</span><span class="name">L. Varga</span><span class="gap">Leader</span></li>
+          <li class="on"><span class="pos">2</span><span class="cls hy"></span><span class="num">51</span><span class="name">T. Brennan</span><span class="gap battle">+0.6</span></li>
+          <li><span class="pos">3</span><span class="cls hy"></span><span class="num">12</span><span class="name">S. Okafor</span><span class="gap">+4.1</span></li>
+          <li><span class="pos">4</span><span class="cls p2"></span><span class="num">22</span><span class="name">J. Lindqvist</span><span class="pit">PIT</span></li>
+          <li><span class="pos">5</span><span class="cls p2"></span><span class="num">38</span><span class="name">R. Moreau</span><span class="gap">+1 Lap</span></li>
+          <li><span class="pos">6</span><span class="cls gt"></span><span class="num">92</span><span class="name">K. Haddad</span><span class="gap">+2 Laps</span></li>
+        </ol>
+        <figcaption class="tower-foot">Illustration of the timing tower. Names are made up.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>What it does</h2>
+      <p class="lead">Everything a league caster needs on one screen, and graphics viewers already know from endurance racing on TV.</p>
+      <div class="features">
+        <article class="feature" style="--c: var(--text)">
+          <h3>Live timing per class</h3>
+          <p>Hypercar, LMP2, LMGT3 and more, each in its own table with gaps, intervals, sectors, pit stops, damage and track limits.</p>
+        </article>
+        <article class="feature" style="--c: #f97316">
+          <h3>Battles at a glance</h3>
+          <p>Close fights within a class are marked as they start, trains and packs are told apart, and one click puts the camera on them.</p>
+        </article>
+        <article class="feature" style="--c: var(--accent)">
+          <h3>Camera control</h3>
+          <p>Click a car to watch it, switch between cockpit, TV and onboard cameras, or use keyboard shortcuts. Nightlap also follows the camera you pick in the game.</p>
+        </article>
+        <article class="feature" style="--c: #facc15">
+          <h3>Race feed</h3>
+          <p>Pit stops with stationary time, penalties, retirements, contacts, slow cars and flags, as they happen.</p>
+        </article>
+        <article class="feature" style="--c: var(--red)">
+          <h3>OBS overlays</h3>
+          <p>Timing tower, battle box, live lap, "now watching" lower third, fastest-lap banner and session info, each as a browser source.</p>
+        </article>
+        <article class="feature" style="--c: var(--purple)">
+          <h3>League extras</h3>
+          <p>Pro/Am cups from your entry list, car make logos, and recordings you can play back to prepare or review a broadcast.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><div><strong>Turn on plugins in Le Mans Ultimate</strong><span>Settings &gt; Gameplay &gt; Enable Plugins, once. Then join the race as a spectator.</span></div></li>
+        <li><div><strong>Start Nightlap</strong><span>It finds the game by itself and shows the session within seconds.</span></div></li>
+        <li><div><strong>Add the overlays to OBS</strong><span>Copy each overlay's address from Nightlap into a browser source. Everything runs on your PC: no account, no cloud.</span></div></li>
+      </ol>
+      <ul class="req" aria-label="Requirements">
+        <li>Windows 10 or 11</li>
+        <li>Le Mans Ultimate</li>
+        <li>OBS Studio</li>
+        <li>Game, OBS and Nightlap on the same PC</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Jonas Knoefel</span>
+    <nav aria-label="Legal">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/impressum/">Impressum</a>
+    </nav>
+    <p>Nightlap is an independent fan project. It is not affiliated with or endorsed by Le Mans Ultimate, Studio 397, Motorsport Games, the ACO or the FIA WEC. Le Mans Ultimate and other names are trademarks of their owners.</p>
+  </div>
+</footer>
+</body>
+</html>
